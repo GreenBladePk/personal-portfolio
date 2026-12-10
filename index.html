@@ -1,0 +1,780 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111111">
+  <meta name="description" content="Prasannakumar Paramasivam — AI Engineer in Bengaluru building production LangGraph agents, RAG retrieval pipelines, and LLM evaluation harnesses.">
+  <title>Prasannakumar Paramasivam — AI Systems Engineer</title>
+  <link rel="icon" href="./mark.svg" type="image/svg+xml">
+  <script>
+    (() => {
+      try {
+        const stored = localStorage.getItem('theme');
+        const theme = stored === 'light' || stored === 'dark' ? stored : 'dark';
+        document.documentElement.dataset.theme = theme;
+        document.documentElement.style.colorScheme = theme;
+      } catch {}
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/index-CTN4eXNX.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-6WiruPO0.css">
+</head>
+<body>
+  <a href="#main" class="skip">Skip to content</a>
+
+  <!-- Fixed Left Navigation Rail (HamishMW Architecture) -->
+  <header class="mast">
+    <a class="brand" href="#home" aria-label="Prasannakumar Paramasivam, home">
+      <img src="./mark.svg" alt="" width="46" height="46">
+    </a>
+
+    <nav class="rail-nav" aria-label="Primary navigation">
+      <div class="rail-list">
+        <a class="rail-link" href="#experience">Experience</a>
+        <a class="rail-link" href="#skills">Skills</a>
+        <a class="rail-link" href="#projects">Projects</a>
+        <a class="rail-link" href="#concepts">Concepts</a>
+        <a class="rail-link" href="#about">About</a>
+        <a class="rail-link" href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <div class="rail-icons" aria-label="Social links">
+      <a class="icon-link" href="https://github.com/GreenBladePk" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-1.05-.01-1.91-2.51.47-3.16-.63-3.36-1.2-.11-.3-.6-1.22-1.02-1.46-.35-.19-.85-.66-.01-.68.79-.01 1.35.75 1.54 1.06.9 1.55 2.34 1.11 2.91.85.09-.67.35-1.11.63-1.37-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.75-.1-.26-.45-1.31.1-2.72 0 0 .84-.27 2.75 1.05A9.3 9.3 0 0 1 12 6.94c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.46.1 2.72.64.71 1.03 1.63 1.03 2.75 0 3.95-2.34 4.82-4.57 5.08.36.32.68.93.68 1.88 0 1.36-.01 2.45-.01 2.79 0 .27.18.59.69.49A10.26 10.26 0 0 0 22 12.26C22 6.58 17.52 2 12 2Z" />
+        </svg>
+      </a>
+      <a class="icon-link" href="https://www.linkedin.com/in/prasannakumar-paramasivam" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z" />
+        </svg>
+      </a>
+      <a class="icon-link" href="./Prasannakumar-Resume.pdf" download aria-label="Download resume">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+          <polyline points="14 2 14 8 20 8" />
+          <line x1="12" y1="18" x2="12" y2="12" />
+          <polyline points="9 15 12 18 15 15" />
+        </svg>
+      </a>
+    </div>
+  </header>
+
+  <!-- Desktop Top-Right Theme Toggle -->
+  <button type="button" class="theme-toggle" aria-label="Toggle light or dark theme">
+    <svg width="34" height="34" viewBox="0 0 38 38" aria-hidden="true">
+      <defs>
+        <mask id="theme-mask-desktop">
+          <circle class="theme-toggle-circle" data-mask="true" cx="19" cy="19" r="13" />
+          <circle class="theme-toggle-mask" cx="25" cy="14" r="9" />
+        </mask>
+      </defs>
+      <path class="theme-toggle-rays" d="M19 3v7M19 35v-7M32.856 11l-6.062 3.5M5.144 27l6.062-3.5M5.144 11l6.062 3.5M32.856 27l-6.062-3.5" />
+      <circle class="theme-toggle-circle" mask="url(#theme-mask-desktop)" cx="19" cy="19" r="12" />
+    </svg>
+  </button>
+
+  <!-- Mobile Nav Toggle & Frosted Overlay -->
+  <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="mobile-nav" aria-label="Toggle menu">
+    <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+      <line x1="4" y1="9" x2="24" y2="9" />
+      <line x1="4" y1="19" x2="24" y2="19" />
+    </svg>
+  </button>
+
+  <nav id="mobile-nav" class="mobile-nav" data-visible="false" aria-hidden="true" inert aria-label="Mobile navigation">
+    <a class="mobile-nav-link" href="#experience">Experience</a>
+    <a class="mobile-nav-link" href="#skills">Skills</a>
+    <a class="mobile-nav-link" href="#projects">Projects</a>
+    <a class="mobile-nav-link" href="#concepts">Concepts</a>
+    <a class="mobile-nav-link" href="#about">About</a>
+    <a class="mobile-nav-link" href="#contact">Contact</a>
+    <a class="mobile-nav-link" href="./Prasannakumar-Resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+    <div class="mobile-nav-footer">
+      <div class="mobile-nav-icons">
+        <a class="icon-link" href="https://github.com/GreenBladePk" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
+        <a class="icon-link" href="https://www.linkedin.com/in/prasannakumar-paramasivam" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">IN</a>
+      </div>
+      <button type="button" class="theme-toggle" aria-label="Toggle light or dark theme">
+        <svg width="34" height="34" viewBox="0 0 38 38" aria-hidden="true">
+          <defs>
+            <mask id="theme-mask-mobile">
+              <circle class="theme-toggle-circle" data-mask="true" cx="19" cy="19" r="13" />
+              <circle class="theme-toggle-mask" cx="25" cy="14" r="9" />
+            </mask>
+          </defs>
+          <path class="theme-toggle-rays" d="M19 3v7M19 35v-7M32.856 11l-6.062 3.5M5.144 27l6.062-3.5M5.144 11l6.062 3.5M32.856 27l-6.062-3.5" />
+          <circle class="theme-toggle-circle" mask="url(#theme-mask-mobile)" cx="19" cy="19" r="12" />
+        </svg>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- 01 // HERO -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-inner">
+        <p class="hero-eyebrow">01 // AI Engineering Systems</p>
+        <h1 class="hero-name" id="hero-title">
+          <span class="decoder-text" data-decoder="eager" data-delay="180" data-text="Prasannakumar Paramasivam">
+            <span class="visually-hidden">Prasannakumar Paramasivam</span>
+            <span class="decoder-content" aria-hidden="true">Prasannakumar Paramasivam</span>
+          </span>
+        </h1>
+
+        <h2 class="hero-display">AI Systems<br>Engineer<span class="hero-stop">.</span></h2>
+
+        <p class="hero-intro">
+          I build retrieval pipelines, tool-calling LangGraph agents, and evaluation harnesses — engineered for predictable latency and production reliability.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button" href="#experience">
+            Explore experience
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path d="M5 12h14M13 6l6 6-6 6" />
+            </svg>
+          </a>
+          <a class="button" data-secondary="true" href="#projects">View projects</a>
+          <a class="button" data-secondary="true" href="./Prasannakumar-Resume.pdf" download>Download resume</a>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="space-stage">
+          <svg class="space-fallback" viewBox="0 0 600 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="300" cy="300" r="228" stroke="#00e5ff" stroke-opacity="0.22" stroke-dasharray="8 10" />
+            <ellipse cx="300" cy="300" rx="262" ry="96" transform="rotate(-24 300 300)" stroke="#00e5ff" stroke-opacity="0.45" />
+            <ellipse cx="300" cy="300" rx="242" ry="88" transform="rotate(28 300 300)" stroke="#e040fb" stroke-opacity="0.38" />
+            <polygon points="300,144 435,222 435,378 300,456 165,378 165,222" stroke="#00e5ff" stroke-opacity="0.5" />
+            <circle cx="300" cy="300" r="62" fill="#00e5ff" fill-opacity="0.16" stroke="#00e5ff" stroke-opacity="0.7" />
+          </svg>
+          <canvas></canvas>
+        </div>
+        <div class="space-hud">
+          <span>ORBITAL NEURAL CORE // SYNAPTIC LATTICE</span>
+          <span>SYS.NOMINAL</span>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <span>BLR · 12.97°N 77.59°E · IST (UTC+5:30)</span>
+        <button type="button" class="motion-control" hidden>Pause motion</button>
+      </div>
+      <a class="scroll-indicator" href="#experience" aria-label="Scroll to experience" data-hidden="false"></a>
+    </section>
+
+    <!-- 02 // EXPERIENCE (Vasan Mission Log structure + Resume telemetry) -->
+    <section class="section" id="experience" aria-labelledby="experience-title">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">02 // Mission Log</span>
+          </div>
+          <h2 class="section-title" id="experience-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Experience">
+              <span class="visually-hidden">Experience</span>
+              <span class="decoder-content" aria-hidden="true">Experience</span>
+            </span>
+          </h2>
+          <p class="section-lead">Career telemetry — production agent systems, evaluation pipelines, and computer vision deployments in reverse-chronological order.</p>
+        </div>
+      </div>
+
+      <div class="mission-list">
+        <article class="mission-card">
+          <div class="mission-top">
+            <div>
+              <p class="mission-log-tag"><span class="status-dot" aria-hidden="true"></span> LOG 02 // ACTIVE</p>
+              <h3 class="mission-role">Consultant — Generative AI Engineer</h3>
+              <p class="mission-company">Ernst &amp; Young (EY)</p>
+            </div>
+            <div class="mission-meta">
+              <div>Jul 2025 — Present</div>
+              <div>Bengaluru, India · Full-Time</div>
+            </div>
+          </div>
+
+          <div class="mission-body">
+            <ul class="mission-bullets">
+              <li><strong>Agent Evaluation &amp; Regression Gates:</strong> Built evaluation harnesses for enterprise LangGraph workflows using golden datasets, automated regression gates, and human-in-the-loop (HITL) review — cutting manual review time by 30%.</li>
+              <li><strong>Latency &amp; Cost Optimization:</strong> Reduced agent workflow latency by 62% (850 ms → 320 ms) through asynchronous execution and semantic caching of LLM calls, reducing token spend on repeated queries.</li>
+              <li><strong>Multi-Agent Databricks Library:</strong> Architected a configuration-driven multi-agent execution library on Databricks using LangGraph, MLflow, and Unity Catalog for Text-to-SQL (NL2SQL) and Management Audit workflows.</li>
+              <li><strong>Production Observability &amp; FastAPI Services:</strong> Deployed Dockerized Python/FastAPI microservices via CI/CD with end-to-end tracing, retries, timeouts, and provider fallbacks, sustaining 98%+ uptime.</li>
+            </ul>
+
+            <div class="mission-side">
+              <div class="telemetry-kpis">
+                <div class="kpi-box">
+                  <strong>62%</strong>
+                  <span>Lower latency (850ms → 320ms)</span>
+                </div>
+                <div class="kpi-box">
+                  <strong>30%</strong>
+                  <span>Less manual HITL review</span>
+                </div>
+                <div class="kpi-box">
+                  <strong>98%+</strong>
+                  <span>Production service uptime</span>
+                </div>
+              </div>
+              <div class="chip-row" aria-label="Technologies used at EY">
+                <span class="chip">LangGraph</span>
+                <span class="chip">Databricks</span>
+                <span class="chip">MLflow</span>
+                <span class="chip">Unity Catalog</span>
+                <span class="chip">FastAPI</span>
+                <span class="chip">Docker</span>
+                <span class="chip">NL2SQL</span>
+                <span class="chip">Semantic Cache</span>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="mission-card">
+          <div class="mission-top">
+            <div>
+              <p class="mission-log-tag">LOG 01 // DEPLOYED</p>
+              <h3 class="mission-role">Computer Vision Engineer Intern</h3>
+              <p class="mission-company">TensorGo Softwares Pvt. Ltd.</p>
+            </div>
+            <div class="mission-meta">
+              <div>Jan 2025 — Jun 2025</div>
+              <div>Hyderabad, India · Internship</div>
+            </div>
+          </div>
+
+          <div class="mission-body">
+            <ul class="mission-bullets">
+              <li><strong>Met-X Broadcast Analytics Pipeline:</strong> Engineered and deployed an automated broadcast program segmentation and metadata tagging pipeline for BARC.</li>
+              <li><strong>Throughput Acceleration:</strong> Automated a workflow previously estimated at one person-day per channel down to 4 hours per channel.</li>
+              <li><strong>Accuracy &amp; Recognition:</strong> Cut classification and tagging error rates from 20–25% down to 8–10%; Met-X earned recognition at the NVIDIA AI Summit.</li>
+            </ul>
+
+            <div class="mission-side">
+              <div class="telemetry-kpis">
+                <div class="kpi-box">
+                  <strong>4 hrs</strong>
+                  <span>Channel turnaround (vs 1 day)</span>
+                </div>
+                <div class="kpi-box">
+                  <strong>8–10%</strong>
+                  <span>Error rate (from 20–25%)</span>
+                </div>
+                <div class="kpi-box">
+                  <strong>NVIDIA</strong>
+                  <span>AI Summit recognition</span>
+                </div>
+              </div>
+              <div class="chip-row" aria-label="Technologies used at TensorGo">
+                <span class="chip">Python</span>
+                <span class="chip">Computer Vision</span>
+                <span class="chip">Broadcast Analytics</span>
+                <span class="chip">Video Segmentation</span>
+                <span class="chip">Metadata Tagging</span>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 03 // SKILLS (Vasan Systems Grid + Interactive Query Strip) -->
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">03 // Systems</span>
+          </div>
+          <h2 class="section-title" id="skills-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Technical skills">
+              <span class="visually-hidden">Technical skills</span>
+              <span class="decoder-content" aria-hidden="true">Technical skills</span>
+            </span>
+          </h2>
+          <p class="section-lead">Core capabilities across the production LLM, retrieval, evaluation, and cloud deployment stack.</p>
+        </div>
+      </div>
+
+      <div class="system-readout" role="status" aria-live="polite">
+        <span class="prompt-glyph">&gt;</span>
+        <span id="skill-readout">Hover or focus any system module to inspect how it is used in production.</span>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-panel">
+          <div class="skill-panel-head">
+            <h3>Agent Engineering</h3>
+            <span class="skill-panel-code">03.1</span>
+          </div>
+          <div class="skill-chips">
+            <button type="button" class="skill-chip" data-note="Stateful multi-agent graphs, conditional routing, and config-driven execution on Databricks.">LangGraph</button>
+            <button type="button" class="skill-chip" data-note="Production reasoning and tool-calling workloads across enterprise workflows.">Claude API</button>
+            <button type="button" class="skill-chip" data-note="Multimodal and long-context model routing with structured output contracts.">Gemini API</button>
+            <button type="button" class="skill-chip" data-note="Function calling, JSON schema enforcement, and gateway fallback routing.">OpenAI API</button>
+            <button type="button" class="skill-chip" data-note="Strict parameter schemas, bounded execution loops, and safe error recovery.">Tool Calling</button>
+            <button type="button" class="skill-chip" data-note="Schema-validated payloads that downstream services can verify deterministically.">Structured JSON</button>
+            <button type="button" class="skill-chip" data-note="Role contracts, grounded refusal instructions, and deterministic prompt scaffolds.">Prompt Engineering</button>
+          </div>
+        </article>
+
+        <article class="skill-panel">
+          <div class="skill-panel-head">
+            <h3>Retrieval &amp; Document AI</h3>
+            <span class="skill-panel-code">03.2</span>
+          </div>
+          <div class="skill-chips">
+            <button type="button" class="skill-chip" data-note="Hybrid retrieval pipelines grounding enterprise Q&amp;A and audit workflows.">RAG Pipelines</button>
+            <button type="button" class="skill-chip" data-note="PostgreSQL vector indexing and similarity search for low-latency document lookup.">pgvector</button>
+            <button type="button" class="skill-chip" data-note="Chunking strategies and dense vector representations tuned for domain recall.">Embeddings</button>
+            <button type="button" class="skill-chip" data-note="Automated extraction and layout parsing across enterprise documents.">OCR &amp; Doc AI</button>
+            <button type="button" class="skill-chip" data-note="Natural-language analytics translating user intent into governed SQL queries.">Text-to-SQL</button>
+            <button type="button" class="skill-chip" data-note="Multi-turn stateful assistants backed by tool execution and verified sources.">Conversational AI</button>
+          </div>
+        </article>
+
+        <article class="skill-panel">
+          <div class="skill-panel-head">
+            <h3>Evaluation &amp; Optimization</h3>
+            <span class="skill-panel-code">03.3</span>
+          </div>
+          <div class="skill-chips">
+            <button type="button" class="skill-chip" data-note="Curated benchmark sets converted directly from production failure traces.">Golden Datasets</button>
+            <button type="button" class="skill-chip" data-note="Automated pre-release checks preventing prompt or model regressions.">Regression Gates</button>
+            <button type="button" class="skill-chip" data-note="Input/output validation, grounded refusal checks, and policy boundaries.">Guardrails</button>
+            <button type="button" class="skill-chip" data-note="Escalation workflows that cut manual enterprise review time by 30%.">HITL Review</button>
+            <button type="button" class="skill-chip" data-note="End-to-end span tracing across model calls, tool invocations, and failure modes.">LLM Tracing</button>
+            <button type="button" class="skill-chip" data-note="Helped cut workflow latency by 62% (850 ms → 320 ms) and reduce token spend.">Semantic Caching</button>
+            <button type="button" class="skill-chip" data-note="Reserving window capacity for tool outputs, retrieved evidence, and synthesis.">Context Budgeting</button>
+          </div>
+        </article>
+
+        <article class="skill-panel">
+          <div class="skill-panel-head">
+            <h3>Backend &amp; Platforms</h3>
+            <span class="skill-panel-code">03.4</span>
+          </div>
+          <div class="skill-chips">
+            <button type="button" class="skill-chip" data-note="Primary runtime for async agent services, evaluation harnesses, and CV pipelines.">Python</button>
+            <button type="button" class="skill-chip" data-note="Analytical querying, pgvector operations, and NL2SQL target execution.">SQL</button>
+            <button type="button" class="skill-chip" data-note="Dockerized inference and tool-orchestration APIs running at 98%+ uptime.">FastAPI</button>
+            <button type="button" class="skill-chip" data-note="Containerized service builds shipped through automated CI/CD pipelines.">Docker</button>
+            <button type="button" class="skill-chip" data-note="Enterprise platform hosting the config-driven multi-agent NL2SQL &amp; audit library.">Databricks</button>
+            <button type="button" class="skill-chip" data-note="Experiment tracking, model lineage, and agent evaluation logging.">MLflow</button>
+            <button type="button" class="skill-chip" data-note="Governed enterprise tables and permissions for multi-agent SQL execution.">Unity Catalog</button>
+            <button type="button" class="skill-chip" data-note="Cloud infrastructure and enterprise deployment environments.">Azure</button>
+            <button type="button" class="skill-chip" data-note="Serverless cloud data warehousing for large-scale analytics.">BigQuery</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 // PROJECTS & PUBLICATION (Hamish 3D Device Showcase + Katakana Watermarks) -->
+    <section class="section" id="projects" aria-labelledby="projects-title">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">04 // Engineering portfolio</span>
+          </div>
+          <h2 class="section-title" id="projects-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Projects">
+              <span class="visually-hidden">Projects</span>
+              <span class="decoder-content" aria-hidden="true">Projects</span>
+            </span>
+          </h2>
+          <p class="section-lead">Interactive prototypes and research spanning recursive generative video, audio deepfake classification, and clinical NLP.</p>
+        </div>
+        <a class="button" data-secondary="true" href="https://github.com/GreenBladePk" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+      </div>
+
+      <div class="project-list">
+        <!-- Project 01: RecurVid (3D MacBook Pro) -->
+        <article class="project-summary" aria-labelledby="recurvid-title">
+          <div class="project-details" data-reveal>
+            <div class="section-index">
+              <div class="divider" aria-hidden="true">
+                <div class="divider-line"></div>
+                <div class="divider-notch"></div>
+              </div>
+              <span class="index-label">01 // Generative Video</span>
+            </div>
+
+            <h3 class="project-title" id="recurvid-title">
+              <span class="decoder-text" data-decoder="scroll" data-text="RecurVid">
+                <span class="visually-hidden">RecurVid</span>
+                <span class="decoder-content" aria-hidden="true">RecurVid</span>
+              </span>
+            </h3>
+            <p class="project-desc">
+              One image becomes a continuous sequence of video segments. This FramePack-inspired image-to-video prototype compresses earlier frames into a fixed-size temporal context window for each recursive generation step, paired with an interactive Gradio interface.
+            </p>
+
+            <div class="chip-row">
+              <span class="chip">Image-to-Video</span>
+              <span class="chip">Temporal Compression</span>
+              <span class="chip">Python</span>
+              <span class="chip">Gradio</span>
+            </div>
+
+            <div class="study-controls">
+              <div class="study-control-head">
+                <label for="frame">Illustrated frame study</label>
+                <output for="frame" id="frame-readout">01 / 32</output>
+              </div>
+              <input id="frame" type="range" min="1" max="32" value="1" step="1" aria-label="Scrub the illustrated frame sequence">
+              <small>Scrub to move through the recursive temporal sequence inside the MacBook viewport.</small>
+            </div>
+
+            <a class="button" href="https://github.com/GreenBladePk/RecurVid" target="_blank" rel="noopener noreferrer">
+              Explore project
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="project-preview">
+            <svg class="project-watermark" viewBox="0 0 760 220" aria-hidden="true" focusable="false">
+              <use href="./cyber-marks.svg#cyber-project"></use>
+            </svg>
+            <div class="device-stage" data-device-host="laptop" role="img" aria-label="3D MacBook Pro displaying RecurVid frame sequence">
+              <canvas class="device-canvas"></canvas>
+              <canvas id="film" class="fallback-screen" width="1280" height="800" aria-label="Illustrated mountain landscape moving through a 32-frame sequence"></canvas>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 02: Real-Time Audio Deepfake Detection (Dual 3D iPhones) -->
+        <article class="project-summary is-alternate" aria-labelledby="audio-title">
+          <div class="project-details" data-reveal>
+            <div class="section-index">
+              <div class="divider" aria-hidden="true">
+                <div class="divider-line"></div>
+                <div class="divider-notch"></div>
+              </div>
+              <span class="index-label">02 // Audio Intelligence</span>
+            </div>
+
+            <h3 class="project-title" id="audio-title">
+              <span class="decoder-text" data-decoder="scroll" data-text="Audio deepfake detection">
+                <span class="visually-hidden">Audio deepfake detection</span>
+                <span class="decoder-content" aria-hidden="true">Audio deepfake detection</span>
+              </span>
+            </h3>
+            <p class="project-desc">
+              A MobileNetV2 classifier trained to detect synthetic speech artifacts in real time. The backend pipeline extracts MFCC and spectral centroid features using librosa and streams predictions to a React and Node.js interface.
+            </p>
+
+            <div class="chip-row">
+              <span class="chip">MobileNetV2</span>
+              <span class="chip">librosa</span>
+              <span class="chip">MFCC Features</span>
+              <span class="chip">React</span>
+              <span class="chip">Node.js</span>
+            </div>
+
+            <div class="study-controls">
+              <div class="study-control-head">
+                <span>Signal study</span>
+                <div class="mode-switch" role="group" aria-label="Audio visualization mode">
+                  <button type="button" aria-pressed="true" data-view="wave">Waveform</button>
+                  <button type="button" aria-pressed="false" data-view="spectrum">Spectrum</button>
+                </div>
+              </div>
+              <small>Toggle between the time-domain waveform and frequency spectrum across the dual 3D screens.</small>
+            </div>
+
+            <a class="button" href="https://github.com/GreenBladePk/Real-time-Audio-Deepfake-Detection" target="_blank" rel="noopener noreferrer">
+              View source code
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="project-preview">
+            <svg class="project-watermark" viewBox="0 0 760 220" aria-hidden="true" focusable="false">
+              <use href="./cyber-marks.svg#cyber-project"></use>
+            </svg>
+            <div class="device-stage" data-device-host="dual-phone" role="img" aria-label="Dual 3D smartphones showing waveform and spectrum views">
+              <canvas class="device-canvas"></canvas>
+              <canvas id="signal-wave" class="fallback-screen" width="560" height="768" aria-label="Synthesized audio signal waveform"></canvas>
+              <canvas id="signal-spec" class="fallback-screen" width="560" height="768" hidden aria-label="frequency spectrum visualization"></canvas>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Research Publication -->
+      <article class="publication-card" aria-labelledby="pub-title">
+        <div>
+          <p class="mission-log-tag">03 // Research Publication · Springer · 2025</p>
+          <h3 id="pub-title">AI-Driven Symptom Analysis</h3>
+          <p>Co-authored a study on leveraging medical history and reported symptoms in a conversational chatbot for early disease prediction — published in <em>Intelligent Systems and Sustainable Computing</em> (2025).</p>
+        </div>
+        <a class="button" data-secondary="true" href="https://link.springer.com/chapter/10.1007/978-981-97-8355-7_25" target="_blank" rel="noopener noreferrer">Read chapter</a>
+      </article>
+    </section>
+
+    <!-- 05 // AGENTIC AI CONCEPTS (Vasan 9-card Agent Doctrine Bento Grid) -->
+    <section class="section" id="concepts" aria-labelledby="concepts-title">
+      <div class="section-header" data-reveal>
+        <div>
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">05 // Agent Doctrine</span>
+          </div>
+          <h2 class="section-title" id="concepts-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Agentic AI concepts">
+              <span class="visually-hidden">Agentic AI concepts</span>
+              <span class="decoder-content" aria-hidden="true">Agentic AI concepts</span>
+            </span>
+          </h2>
+          <p class="section-lead">Engineering notes on the architectural decisions that keep production agents accurate, bounded, and observable.</p>
+        </div>
+      </div>
+
+      <div class="doctrine-grid">
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-01</span><span>CONTRACT</span></div>
+            <h3>Prompt Engineering</h3>
+            <p>Define the task, permitted tools, and output schema unambiguously so downstream services receive contracts they can validate deterministically.</p>
+          </div>
+          <div class="doctrine-tags"><span>ROLE FRAMING</span><span>SCHEMAS</span><span>STRUCTURED JSON</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-02</span><span>MEMORY</span></div>
+            <h3>Context Engineering</h3>
+            <p>Retrieve high-signal evidence for the active query while reserving context budget for intermediate tool responses and final synthesis.</p>
+          </div>
+          <div class="doctrine-tags"><span>RETRIEVAL</span><span>COMPACTION</span><span>TOKEN BUDGET</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-03</span><span>RUNTIME</span></div>
+            <h3>Agent Harnesses</h3>
+            <p>Wrap model invocations in an execution layer that validates tool arguments, logs full trajectories, and gives failed calls safe recovery paths.</p>
+          </div>
+          <div class="doctrine-tags"><span>TOOL SCHEMAS</span><span>TRACE LOGS</span><span>RECOVERY</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-04</span><span>CONTROL</span></div>
+            <h3>Agent Loops</h3>
+            <p>Every tool observation informs the next step. Explicit stop conditions, retry caps, and HITL checkpoints keep execution bounded.</p>
+          </div>
+          <div class="doctrine-tags"><span>PLAN-ACT-OBSERVE</span><span>RETRY LIMITS</span><span>HITL GATES</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-05</span><span>GRAPH</span></div>
+            <h3>Knowledge Graphs</h3>
+            <p>Model entities and explicit relationships when answers depend on multi-hop record connectivity, preserving source provenance on every edge.</p>
+          </div>
+          <div class="doctrine-tags"><span>ENTITIES</span><span>RELATIONS</span><span>PROVENANCE</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-06</span><span>FLEET</span></div>
+            <h3>Multi-Agent Orchestration</h3>
+            <p>Assign scoped responsibilities and shared state. My Databricks library uses configuration to assemble LangGraph workflows for NL2SQL and audits.</p>
+          </div>
+          <div class="doctrine-tags"><span>LANGGRAPH</span><span>SHARED STATE</span><span>NL2SQL</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-07</span><span>QUALITY</span></div>
+            <h3>Evaluation &amp; Evals</h3>
+            <p>Measure every change against golden datasets. At EY, production failure traces become permanent regression gates replayed before release.</p>
+          </div>
+          <div class="doctrine-tags"><span>GOLDEN SETS</span><span>REGRESSION GATES</span><span>REPLAY</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-08</span><span>ROUTING</span></div>
+            <h3>Model Gateways</h3>
+            <p>Centralize timeouts, provider fallbacks, semantic caching, and per-request latency telemetry behind one unified gateway boundary.</p>
+          </div>
+          <div class="doctrine-tags"><span>FALLBACKS</span><span>SEMANTIC CACHE</span><span>TELEMETRY</span></div>
+        </article>
+
+        <article class="doctrine-card">
+          <div>
+            <div class="doctrine-code"><span>C-09</span><span>SAFETY</span></div>
+            <h3>Guardrails</h3>
+            <p>Validate structured JSON payloads, enforce grounded refusal when evidence is missing, and route low-confidence decisions to human review.</p>
+          </div>
+          <div class="doctrine-tags"><span>GROUNDED REFUSAL</span><span>VALIDATION</span><span>POLICY</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 06 // ABOUT (Hamish Profile Layout + Vertical Katakana + Education & Credentials) -->
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="about-grid" data-reveal>
+        <div class="about-copy">
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">06 // About Me</span>
+          </div>
+
+          <h2 id="about-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Hi, I’m Prasannakumar.">
+              <span class="visually-hidden">Hi, I’m Prasannakumar.</span>
+              <span class="decoder-content" aria-hidden="true">Hi, I’m Prasannakumar.</span>
+            </span>
+          </h2>
+
+          <p>
+            I’m an AI Engineer based in Bengaluru working across the production LLM stack — from cloud data pipelines and pgvector retrieval services to self-hosted FastAPI inference and tool-calling LangGraph agents.
+          </p>
+          <p>
+            I care deeply about what happens after a prototype works: how it fails in edge cases, how to measure quality with golden datasets, and how to bring latency and serving costs down without sacrificing reliability.
+          </p>
+
+          <div class="about-subgrid">
+            <div class="about-block">
+              <h3>Education</h3>
+              <p><strong>National Institute of Technology Puducherry</strong> — B.Tech in Computer Science &amp; Engineering (Specialization: AI &amp; Machine Learning), Dec 2021 – Jun 2025 · CGPA: 8.05/10</p>
+            </div>
+
+            <div class="about-block">
+              <h3>Credentials &amp; Recognition</h3>
+              <ul>
+                <li><a href="https://credentials.databricks.com/37ab15ed-f822-496a-99e9-571a50aa465c" target="_blank" rel="noopener noreferrer">Databricks Certified Generative AI Engineer Associate</a> · 2026</li>
+                <li><a href="https://drive.google.com/file/d/16-FoWcmSWd_b9V8p5TjiQufAy8AMTz1B/view" target="_blank" rel="noopener noreferrer">EY Business Extraordinaire Award</a> · 2026</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="about-actions">
+            <a class="button" href="#contact">
+              Send me a message
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
+            </a>
+            <a class="button" data-secondary="true" href="./Prasannakumar-Resume.pdf" download>Download resume</a>
+          </div>
+        </div>
+
+        <div class="profile-visual">
+          <div class="profile-frame">
+            <img src="./portrait.jpg" loading="lazy" alt="Prasannakumar Paramasivam" width="420" height="500">
+          </div>
+          <svg class="profile-watermark" viewBox="0 0 136 766" aria-hidden="true" focusable="false">
+            <use href="./cyber-marks.svg#cyber-profile"></use>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 // CONTACT (Hamish Minimal Underline Form + Vasan Transmission Details) -->
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="contact-grid" data-reveal>
+        <div>
+          <div class="section-index">
+            <div class="divider" aria-hidden="true">
+              <div class="divider-line"></div>
+              <div class="divider-notch"></div>
+            </div>
+            <span class="index-label">07 // Transmission</span>
+          </div>
+
+          <h2 class="section-title" id="contact-title">
+            <span class="decoder-text" data-decoder="scroll" data-text="Say hello.">
+              <span class="visually-hidden">Say hello.</span>
+              <span class="decoder-content" aria-hidden="true">Say hello.</span>
+            </span>
+          </h2>
+          <p class="section-lead">Open to AI engineering roles, applied research collaborations, and conversations about production agent systems.</p>
+
+          <div class="contact-meta">
+            <div class="contact-row">
+              <span class="contact-row-label">// Direct Line</span>
+              <div class="email-line">
+                <a class="email-link" href="mailto:prasannakumar.param@gmail.com">prasannakumar.param@gmail.com</a>
+                <button type="button" class="copy-email" data-email="prasannakumar.param@gmail.com">
+                  <span class="copy-status" aria-live="polite">Copy</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-row-label">// Network</span>
+              <div class="contact-links">
+                <a class="button" data-secondary="true" href="https://www.linkedin.com/in/prasannakumar-paramasivam" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a class="button" data-secondary="true" href="https://github.com/GreenBladePk" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a class="button" data-secondary="true" href="./Prasannakumar-Resume.pdf" download>Resume PDF</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <span class="contact-row-label">// Location &amp; Availability</span>
+              <span>Bengaluru, India · IST (UTC+5:30) · Open to Opportunities</span>
+            </div>
+          </div>
+        </div>
+
+        <form id="contact-form" class="contact-form" action="mailto:prasannakumar.param@gmail.com" method="post" enctype="text/plain">
+          <label class="field">
+            <span>Your name</span>
+            <input name="name" autocomplete="name" required maxlength="100" placeholder="Jane Doe">
+          </label>
+          <label class="field">
+            <span>Your email</span>
+            <input spellcheck="false" type="email" name="email" autocomplete="email" required maxlength="254" placeholder="jane@company.com">
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="4" required maxlength="2000" placeholder="Tell me about the role, team, or problem you are working on..."></textarea>
+          </label>
+          <button class="button" type="submit">
+            Create email draft
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <line x1="22" y1="2" x2="11" y2="13" />
+              <polygon points="22 2 15 22 11 13 2 9 22 2" />
+            </svg>
+          </button>
+          <p class="form-note" role="status">Opens a prefilled draft in your email client so you can review and send.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>© 2026 Prasannakumar Paramasivam</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
+</html>

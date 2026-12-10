@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <defs>
+    <symbol id="cyber-project" viewBox="0 0 760 220">
+      <!-- Orbital telemetry arcs, neural nodes & HUD reticles -->
+      <g fill="none" stroke="currentColor" stroke-width="1.5">
+        <circle cx="380" cy="110" r="92" stroke-dasharray="6 8" opacity="0.55" />
+        <circle cx="380" cy="110" r="64" opacity="0.4" />
+        <ellipse cx="380" cy="110" rx="260" ry="58" transform="rotate(-8 380 110)" stroke-dasharray="14 6" opacity="0.5" />
+        <ellipse cx="380" cy="110" rx="320" ry="74" transform="rotate(6 380 110)" opacity="0.32" />
+        <!-- Crosshairs and horizon ticks -->
+        <line x1="20" y1="110" x2="740" y2="110" stroke-dasharray="3 9" opacity="0.35" />
+        <line x1="380" y1="10" x2="380" y2="210" stroke-dasharray="3 9" opacity="0.35" />
+        <path d="M40 36h44l14 14M720 36h-44l-14 14M40 184h44l14-14M720 184h-44l-14-14" stroke-width="2" opacity="0.7" />
+        <!-- Neural graph links -->
+        <polyline points="118,86 196,58 278,108 214,154 118,86" opacity="0.55" />
+        <polyline points="642,134 564,162 482,112 546,66 642,134" opacity="0.55" />
+        <line x1="196" y1="58" x2="214" y2="154" opacity="0.35" />
+        <line x1="564" y1="162" x2="546" y2="66" opacity="0.35" />
+      </g>
+      <g fill="currentColor">
+        <circle cx="118" cy="86" r="4" opacity="0.75" />
+        <circle cx="196" cy="58" r="5" opacity="0.85" />
+        <circle cx="278" cy="108" r="4" opacity="0.75" />
+        <circle cx="214" cy="154" r="4" opacity="0.65" />
+        <circle cx="642" cy="134" r="4" opacity="0.75" />
+        <circle cx="564" cy="162" r="5" opacity="0.85" />
+        <circle cx="482" cy="112" r="4" opacity="0.75" />
+        <circle cx="546" cy="66" r="4" opacity="0.65" />
+        <polygon points="380,14 385,24 375,24" opacity="0.75" />
+        <polygon points="380,206 385,196 375,196" opacity="0.75" />
+      </g>
+    </symbol>
+
+    <symbol id="cyber-profile" viewBox="0 0 136 766">
+      <!-- Vertical cyberpunk orbital spine & telemetry scale -->
+      <g fill="none" stroke="currentColor" stroke-width="1.6">
+        <line x1="68" y1="20" x2="68" y2="746" stroke-dasharray="4 8" opacity="0.55" />
+        <circle cx="68" cy="120" r="42" stroke-dasharray="8 6" opacity="0.6" />
+        <circle cx="68" cy="120" r="22" opacity="0.8" />
+        <circle cx="68" cy="383" r="54" opacity="0.45" />
+        <circle cx="68" cy="383" r="32" stroke-dasharray="5 5" opacity="0.7" />
+        <circle cx="68" cy="646" r="40" stroke-dasharray="10 6" opacity="0.6" />
+        <!-- Geometric hexagonal & bracket nodes -->
+        <polygon points="68,214 96,230 96,262 68,278 40,262 40,230" opacity="0.65" />
+        <polygon points="68,488 96,504 96,536 68,552 40,536 40,504" opacity="0.65" />
+        <path d="M24 36h18v18M112 36H94v18M24 730h18v-18M112 730H94v-18" stroke-width="2" opacity="0.8" />
+        <!-- Scale ticks -->
+        <path d="M84 180h16M84 196h10M84 296h16M84 312h10M84 454h16M84 470h10M84 570h16M84 586h10" opacity="0.6" />
+      </g>
+      <g fill="currentColor">
+        <circle cx="68" cy="120" r="5" />
+        <circle cx="68" cy="383" r="6" />
+        <circle cx="68" cy="646" r="5" />
+        <rect x="64" y="242" width="8" height="8" transform="rotate(45 68 246)" opacity="0.85" />
+        <rect x="64" y="516" width="8" height="8" transform="rotate(45 68 520)" opacity="0.85" />
+      </g>
+    </symbol>
+  </defs>
+</svg>
